@@ -1,0 +1,83 @@
+WARNING 2025-08-04 16:30:14,220 log 3735 8458411776 Bad Request: /book
+WARNING 2025-08-04 16:30:14,223 log 3735 8458411776 Bad Request: /book
+WARNING 2025-08-04 16:30:14,224 log 3735 8458411776 Bad Request: /book
+INFO 2025-08-04 16:30:14,226 views 3735 8458411776 Booking created: 1 for class 1 by john@example.com
+WARNING 2025-08-04 16:30:14,229 log 3735 8458411776 Bad Request: /bookings
+INFO 2025-08-04 16:32:53,845 autoreload 5453 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:32:57,384 autoreload 5919 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:33:24,942 views 5453 6192574464 Booking created: 1 for class 1 by test@example.com
+WARNING 2025-08-04 16:33:42,140 log 5453 6192574464 Bad Request: /bookings
+INFO 2025-08-04 16:33:42,144 views 5453 6192574464 Booking created: 2 for class 1 by duplicate@example.com
+WARNING 2025-08-04 16:33:42,147 log 5453 6209400832 Bad Request: /book
+ERROR 2025-08-04 16:33:42,149 views 5453 6192574464 Booking error: No GameSession matches the given query.
+WARNING 2025-08-04 16:33:42,150 log 5453 6192574464 Bad Request: /book
+WARNING 2025-08-04 16:33:42,151 log 5453 6192574464 Bad Request: /book
+INFO 2025-08-04 16:35:18,992 autoreload 5919 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/models.py changed, reloading.
+INFO 2025-08-04 16:35:19,279 autoreload 6542 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:19,626 autoreload 5453 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/models.py changed, reloading.
+INFO 2025-08-04 16:35:19,789 autoreload 6543 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:29,049 autoreload 6543 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/serializers.py changed, reloading.
+INFO 2025-08-04 16:35:29,210 autoreload 6565 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:29,583 autoreload 6542 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/serializers.py changed, reloading.
+INFO 2025-08-04 16:35:29,762 autoreload 6566 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:43,518 autoreload 6565 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/views.py changed, reloading.
+INFO 2025-08-04 16:35:43,697 autoreload 6586 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:44,068 autoreload 6566 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/views.py changed, reloading.
+INFO 2025-08-04 16:35:44,234 autoreload 6588 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:55,024 autoreload 6586 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/assignment/urls.py changed, reloading.
+INFO 2025-08-04 16:35:55,214 autoreload 6608 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:35:55,537 autoreload 6588 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/assignment/urls.py changed, reloading.
+INFO 2025-08-04 16:35:55,698 autoreload 6610 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:01,466 autoreload 6608 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/urls.py changed, reloading.
+INFO 2025-08-04 16:36:01,656 autoreload 6624 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:01,927 autoreload 6610 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/urls.py changed, reloading.
+INFO 2025-08-04 16:36:02,097 autoreload 6627 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:25,638 autoreload 6627 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/assignment/settings.py changed, reloading.
+INFO 2025-08-04 16:36:25,818 autoreload 6656 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:26,213 autoreload 6624 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/assignment/settings.py changed, reloading.
+INFO 2025-08-04 16:36:26,383 autoreload 6657 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:43,200 autoreload 6656 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/views.py changed, reloading.
+INFO 2025-08-04 16:36:43,395 autoreload 6682 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:43,784 autoreload 6657 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/views.py changed, reloading.
+INFO 2025-08-04 16:36:43,973 autoreload 6683 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:44,556 autoreload 6682 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/views.py changed, reloading.
+INFO 2025-08-04 16:36:44,724 autoreload 6687 8458411776 Watching for file changes with StatReloader
+INFO 2025-08-04 16:36:45,126 autoreload 6683 8458411776 /Users/suryakiran/Desktop/LLD/Assignments/assignment/app/views.py changed, reloading.
+INFO 2025-08-04 16:36:45,289 autoreload 6691 8458411776 Watching for file changes with StatReloader
+WARNING 2025-08-04 16:38:21,590 log 7231 8458411776 Bad Request: /api/book
+WARNING 2025-08-04 16:38:21,796 log 7231 8458411776 Bad Request: /api/book
+WARNING 2025-08-04 16:38:22,005 log 7231 8458411776 Bad Request: /api/book
+INFO 2025-08-04 16:38:22,213 views 7231 8458411776 Booking created: 1 for class 1 by test@example.com
+WARNING 2025-08-04 16:38:22,420 log 7231 8458411776 Unauthorized: /api/book
+WARNING 2025-08-04 16:38:22,831 log 7231 8458411776 Unauthorized: /api/bookings
+INFO 2025-08-04 16:39:08,528 views 6691 6130855936 Booking created: 3 for class 1 by john@example.com
+WARNING 2025-08-04 16:39:08,535 log 6691 6130855936 Unauthorized: /api/book
+WARNING 2025-08-04 16:39:08,537 log 6691 6130855936 Unauthorized: /api/bookings
+INFO 2025-08-07 10:36:04,009 autoreload 7294 8627199744 Watching for file changes with StatReloader
+WARNING 2025-08-07 10:36:11,730 log 7294 6199914496 Bad Request: /api/token
+WARNING 2025-08-07 10:36:11,738 log 7294 6199914496 Bad Request: /api/book
+WARNING 2025-08-07 10:36:11,740 log 7294 6199914496 Unauthorized: /api/book
+WARNING 2025-08-07 10:36:11,745 log 7294 6199914496 Unauthorized: /api/bookings
+WARNING 2025-08-07 10:36:11,749 log 7294 6199914496 Bad Request: /api/book
+ERROR 2025-08-07 10:36:11,752 views 7294 6199914496 Booking error: No GameSession matches the given query.
+WARNING 2025-08-07 10:36:11,752 log 7294 6199914496 Bad Request: /api/book
+WARNING 2025-08-07 10:36:11,756 log 7294 6199914496 Bad Request: /api/book
+WARNING 2025-08-07 10:36:11,759 log 7294 6199914496 Bad Request: /api/book
+WARNING 2025-08-07 10:36:11,761 log 7294 6216740864 Bad Request: /api/book
+WARNING 2025-08-07 10:36:11,971 log 7294 6216740864 Bad Request: /api/book
+WARNING 2025-08-07 10:37:32,742 log 7294 6199914496 Bad Request: /api/token
+INFO 2025-08-07 10:37:32,750 views 7294 6199914496 Booking created: 4 for class 13 by john@example.com
+WARNING 2025-08-07 10:37:32,752 log 7294 6199914496 Unauthorized: /api/book
+WARNING 2025-08-07 10:37:32,757 log 7294 6199914496 Unauthorized: /api/bookings
+INFO 2025-08-07 10:37:32,760 views 7294 6199914496 Booking created: 5 for class 14 by john@example.com
+WARNING 2025-08-07 10:37:32,764 log 7294 6216740864 Bad Request: /api/book
+ERROR 2025-08-07 10:37:32,772 views 7294 6199914496 Booking error: No GameSession matches the given query.
+WARNING 2025-08-07 10:37:32,772 log 7294 6199914496 Bad Request: /api/book
+WARNING 2025-08-07 10:37:32,802 log 7294 6199914496 Bad Request: /api/book
+INFO 2025-08-07 10:37:32,837 views 7294 6199914496 Booking created: 6 for class 18 by john@example.com
+WARNING 2025-08-07 10:37:32,842 log 7294 6216740864 Bad Request: /api/book
+WARNING 2025-08-07 10:37:32,853 log 7294 6199914496 Bad Request: /api/book
+INFO 2025-08-07 10:37:33,065 views 7294 6216740864 Booking created: 7 for class 16 by jane@example.com
+INFO 2025-08-07 11:08:06,651 autoreload 2343 8441356032 Watching for file changes with StatReloader
+WARNING 2025-08-07 11:08:16,533 log 2343 6159724544 Not Found: /token/refresh
+WARNING 2025-08-07 11:18:09,393 log 2343 6159724544 Bad Request: /api/book

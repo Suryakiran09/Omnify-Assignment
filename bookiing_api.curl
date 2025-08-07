@@ -1,0 +1,32 @@
+# Get Login Token
+
+curl -X POST http://localhost:8000/api/token \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "john_doe",
+    "password": "password123"
+  }'
+
+output - "c8ff8309764780e8eb66706ef8a305be71c1e77b"
+
+------------------------------------------------------
+
+curl -X GET http://localhost:8000/api/classes
+
+------------------------------------------------------
+
+curl -X POST http://localhost:8000/api/book \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Token c8ff8309764780e8eb66706ef8a305be71c1e77b" \
+  -d '{
+    "class_id": 13,
+    "client_name": "John Doe"
+  }'
+
+------------------------------------------------------
+
+curl -X GET http://localhost:8000/api/bookings \
+  -H "Authorization: Token c8ff8309764780e8eb66706ef8a305be71c1e77b"
+
+
+------------------------------------------------------
